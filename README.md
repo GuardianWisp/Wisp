@@ -1,6 +1,6 @@
-# wisp
+# Wisp
 
-A minimal Obsidian theme focused on distraction-free writing.
+A minimal Obsidian theme for distraction-free writing.
 
 ## Features
 
@@ -14,7 +14,7 @@ A minimal Obsidian theme focused on distraction-free writing.
 
 1. Open Obsidian Settings.
 2. Go to Appearance → Themes.
-3. Select `wisp`.
+3. Select `Wisp`.
 
 ## Author
 
